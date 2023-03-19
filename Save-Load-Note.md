@@ -3,6 +3,7 @@
 To save and load notes you need to select option 10),11) respectfully on the main menu.
 
 First off there are 3 implementations of saving in the app. 
+
 _However you will need to go into the **actual code** found in the **main.tk** to change it. More on this towards the end!_
 
 You can enter the notes you would like, then press 11) on the main menu to save them.
