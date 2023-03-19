@@ -10,6 +10,9 @@ You can enter the notes you would like, then press 11) on the main menu to save 
 
 Then, when you would like to load them in you can press 11 on the main menu.
 
+
+***
+
 We have implemented XML, YAML as well as JSON.
 To change which one you would like to use you can take out the "//" comment in front of the one you want to use, and add "//" comment to the other two like this:
 
