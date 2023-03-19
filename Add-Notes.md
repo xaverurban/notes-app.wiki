@@ -8,6 +8,7 @@ You need to type in the following details:
 * Title
 * Priority
 * Category
+
 Note the date and time will get added automatically
 
 You will then be prompted if the action was successful or not.
