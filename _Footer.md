@@ -1,1 +1,1 @@
-Made by Xaver Urban. With the help of ☕️!
+Made by Xaver Urban. With the help of ☕️
