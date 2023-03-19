@@ -11,4 +11,7 @@ You need to type in the following details:
 
 Note the date and time will get added automatically
 
+![image](https://user-images.githubusercontent.com/94607616/226146483-b7cef3b0-6a07-48cb-a18c-9c812ed40d4c.png)
+
+
 You will then be prompted if the action was successful or not.
